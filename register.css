@@ -1,0 +1,365 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#08111f;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    padding:40px 20px;
+
+    overflow-x:hidden;
+
+}
+
+/*==============================
+BACKGROUND
+==============================*/
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+.circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(70px);
+
+    opacity:.45;
+
+    animation:float 10s ease-in-out infinite;
+
+}
+
+.circle1{
+
+    width:350px;
+
+    height:350px;
+
+    background:#1677ff;
+
+    top:-100px;
+
+    left:-100px;
+
+}
+
+.circle2{
+
+    width:280px;
+
+    height:280px;
+
+    background:#29c6ff;
+
+    bottom:-80px;
+
+    right:-80px;
+
+}
+
+.circle3{
+
+    width:180px;
+
+    height:180px;
+
+    background:#005eff;
+
+    top:40%;
+
+    left:65%;
+
+}
+
+@keyframes float{
+
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-25px);}
+    100%{transform:translateY(0);}
+
+}
+
+/*==============================
+CARD
+==============================*/
+
+.register-card{
+
+    width:500px;
+
+    max-width:100%;
+
+    padding:45px;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 20px 70px rgba(0,0,0,.45);
+
+}
+
+/*==============================
+LOGO
+==============================*/
+
+.logo{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:20px;
+
+}
+
+.logo i{
+
+    color:#39a6ff;
+
+    font-size:34px;
+
+}
+
+.logo h2{
+
+    font-weight:700;
+
+}
+
+.register-card h3{
+
+    text-align:center;
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+}
+
+.register-card p{
+
+    text-align:center;
+
+    color:#9eb3ca;
+
+    margin-bottom:35px;
+
+}
+
+/*==============================
+INPUTS
+==============================*/
+
+.input-box{
+
+    display:flex;
+
+    align-items:center;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:15px;
+
+    padding:15px 18px;
+
+    margin-bottom:20px;
+
+    transition:.3s;
+
+}
+
+.input-box:focus-within{
+
+    border-color:#39a6ff;
+
+    box-shadow:0 0 18px rgba(57,166,255,.2);
+
+}
+
+.input-box i{
+
+    color:#39a6ff;
+
+    margin-right:15px;
+
+}
+
+.input-box input,
+.input-box select{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:white;
+
+    font-size:15px;
+
+}
+
+.input-box input::placeholder{
+
+    color:#8da5be;
+
+}
+
+.input-box select{
+
+    appearance:none;
+
+}
+
+.input-box select option{
+
+    color:#000;
+
+}
+
+#togglePassword{
+
+    cursor:pointer;
+
+    color:#8da5be;
+
+}
+
+/*==============================
+TERMS
+==============================*/
+
+.terms{
+
+    margin:15px 0 25px;
+
+    font-size:14px;
+
+    color:#a8bdd2;
+
+}
+
+.terms input{
+
+    margin-right:8px;
+
+}
+
+/*==============================
+BUTTON
+==============================*/
+
+.register-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#1677ff,#29c6ff);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.register-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 35px rgba(0,162,255,.3);
+
+}
+
+/*==============================
+LOGIN LINK
+==============================*/
+
+.login-link{
+
+    text-align:center;
+
+    margin-top:28px;
+
+    color:#a8bdd2;
+
+}
+
+.login-link a{
+
+    color:#39a6ff;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+.login-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:576px){
+
+    .register-card{
+
+        padding:30px 22px;
+
+    }
+
+}

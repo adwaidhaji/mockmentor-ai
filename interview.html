@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview | MockMentor AI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="interview.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fa-solid fa-robot"></i>
+                <h2>MockMentor AI</h2>
+            </div>
+
+            <ul class="nav-links">
+
+              <li>
+    <a href="dashboard.html">
+        <i class="fa-solid fa-house"></i>
+        <span>Dashboard</span>
+    </a>
+</li>
+
+               <li class="active">
+    <a href="interview.html">
+        <i class="fa-solid fa-microphone"></i>
+        <span>AI Interview</span>
+    </a>
+</li>
+
+               <li>
+    <a href="coding.html">
+        <i class="fa-solid fa-code"></i>
+        <span>Coding Round</span>
+    </a>
+</li>
+
+                <li>
+    <a href="resume.html">
+        <i class="fa-solid fa-file-lines"></i>
+        <span>Resume Analyzer</span>
+    </a>
+</li>
+
+              <li>
+    <a href="analytics.html">
+        <i class="fa-solid fa-chart-line"></i>
+        <span>Analytics</span>
+    </a>
+</li>
+
+              <li>
+    <a href="history.html">
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        <span>History</span>
+    </a>
+</li>
+
+               <li>
+    <a href="profile.html">
+        <i class="fa-solid fa-user"></i>
+        <span>Profile</span>
+    </a>
+</li>
+
+              <li>
+    <a href="settings.html">
+        <i class="fa-solid fa-gear"></i>
+        <span>Settings</span>
+    </a>
+</li>
+            </ul>
+
+            <div class="logout" onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+
+                <div class="welcome">
+                    <h1>AI Mock Interview</h1>
+                    <p>Practice interviews with AI and improve your confidence.</p>
+                </div>
+
+                <div class="header-right">
+
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search...">
+                    </div>
+
+                    <div class="notification">
+                        <i class="fa-regular fa-bell"></i>
+                    </div>
+
+                    <div class="profile">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="User">
+                        <div>
+                            <h4>Student Name</h4>
+                            <small>Interview Candidate</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+         <!-- ================= Content ================= -->
+
+<div class="content">
+
+    <section class="interview-page">
+
+        <!-- Interview Setup -->
+
+        <div class="setup-card">
+
+            <div class="card-title">
+
+                <h2>
+                    <i class="fa-solid fa-sliders"></i>
+                    Interview Setup
+                </h2>
+
+                <p>Configure your AI interview before starting.</p>
+
+            </div>
+
+            <div class="setup-grid">
+
+                <div class="setup-item">
+
+                    <label>Job Role</label>
+
+                    <select id="role">
+
+                        <option>Software Engineer</option>
+                        <option>Frontend Developer</option>
+                        <option>Backend Developer</option>
+                        <option>Full Stack Developer</option>
+                        <option>Python Developer</option>
+                        <option>Java Developer</option>
+                        <option>Cloud Engineer</option>
+
+                    </select>
+
+                </div>
+
+                <div class="setup-item">
+
+                    <label>Difficulty</label>
+
+                    <select id="difficulty">
+
+                        <option>Easy</option>
+                        <option selected>Medium</option>
+                        <option>Hard</option>
+
+                    </select>
+
+                </div>
+
+                <div class="setup-item">
+
+                    <label>Duration</label>
+
+                    <select id="duration">
+
+                        <option>15 Minutes</option>
+                        <option selected>30 Minutes</option>
+                        <option>45 Minutes</option>
+
+                    </select>
+
+                </div>
+
+                <div class="setup-item">
+
+                    <label>Questions</label>
+
+                    <select id="questions">
+
+                        <option>5</option>
+                        <option selected>10</option>
+                        <option>15</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <button class="start-btn">
+
+                <i class="fa-solid fa-play"></i>
+
+                Start Interview
+
+            </button>
+
+        </div>
+
+        <!-- Progress Card -->
+
+        <div class="progress-card">
+
+            <div class="progress-header">
+
+                <div>
+
+                    <h2>Interview Progress</h2>
+
+                    <small>Track your interview in real time.</small>
+
+                </div>
+
+                <span>
+
+                    Question 1 / 10
+
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill"></div>
+
+            </div>
+
+            <div class="progress-details">
+
+                <div>
+
+                    <h4>Completed</h4>
+
+                    <p>10%</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Time Left</h4>
+
+                    <p>30:00</p>
+
+                </div>
+
+                <div>
+
+                    <h4>Difficulty</h4>
+
+                    <p>Medium</p>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!-- ================= Interview Area ================= -->
+
+<section class="interview-container">
+
+    <!-- Question Card -->
+
+    <div class="question-card">
+
+        <div class="question-header">
+
+            <div>
+
+                <h2>
+
+                    <i class="fa-solid fa-robot"></i>
+
+                    AI Interview Question
+
+                </h2>
+
+                <small>Category : HR Interview</small>
+
+            </div>
+
+            <span class="question-number">
+
+                Question 1 / 10
+
+            </span>
+
+        </div>
+
+        <div class="question-box">
+
+            <p id="questionText">
+
+                Tell me about yourself and explain why you want to become a Software Engineer.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Answer Card -->
+
+    <div class="answer-card">
+
+        <div class="answer-header">
+
+            <h2>
+
+                <i class="fa-solid fa-microphone"></i>
+
+                Your Answer
+
+            </h2>
+
+            <div class="timer">
+
+                ⏱️ 30:00
+
+            </div>
+
+        </div>
+
+        <textarea
+            id="answerBox"
+            rows="10"
+            placeholder="Type your answer here..."></textarea>
+
+        <div class="answer-info">
+
+            <span>
+
+                Minimum 50 words recommended
+
+            </span>
+
+            <span id="wordCount">
+
+                Words : 0
+
+            </span>
+
+        </div>
+
+        <div class="button-group">
+
+            <button class="secondary-btn">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Previous
+
+            </button>
+
+            <button class="primary-btn">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+                Submit Answer
+
+            </button>
+
+            <button class="secondary-btn">
+
+                Next
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= Bottom Section ================= -->
+
+<section class="bottom-section">
+
+    <!-- Interview Tips -->
+
+    <div class="tips-card">
+
+        <h2>
+            <i class="fa-solid fa-lightbulb"></i>
+            Interview Tips
+        </h2>
+
+        <ul>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Speak confidently.
+            </li>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Give practical examples.
+            </li>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Keep answers concise.
+            </li>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Maintain eye contact (for video interviews).
+            </li>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Stay calm and think before answering.
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- AI Status -->
+
+    <div class="ai-status-card">
+
+        <h2>
+
+            <i class="fa-solid fa-robot"></i>
+
+            AI Assistant
+
+        </h2>
+
+        <div class="status-box">
+
+            <div class="status online"></div>
+
+            <span>AI Ready</span>
+
+        </div>
+
+        <div class="status-info">
+
+            <p>
+
+                The AI interviewer is ready to evaluate your answers.
+
+            </p>
+
+        </div>
+
+        <button class="secondary-btn">
+
+            <i class="fa-solid fa-comments"></i>
+
+            Ask AI Hint
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= Interview Statistics ================= -->
+
+<section class="stats-section">
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-clock"></i>
+
+        <h3>Time Remaining</h3>
+
+        <p>30:00</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-list-check"></i>
+
+        <h3>Questions Left</h3>
+
+        <p>9</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-keyboard"></i>
+
+        <h3>Words Typed</h3>
+
+        <p id="totalWords">0</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-star"></i>
+
+        <h3>Confidence</h3>
+
+        <p>Excellent</p>
+
+    </div>
+
+</section>
+<!-- ================= Interview Complete Modal ================= -->
+
+<div class="completion-modal" id="completionModal">
+
+    <div class="completion-card">
+
+        <i class="fa-solid fa-circle-check complete-icon"></i>
+
+        <h2>Interview Completed!</h2>
+
+        <p>
+            Congratulations! You have successfully completed your AI Mock Interview.
+        </p>
+
+        <div class="completion-stats">
+
+            <div class="completion-box">
+
+                <h3>Overall Score</h3>
+
+                <p>92%</p>
+
+            </div>
+
+            <div class="completion-box">
+
+                <h3>Questions Answered</h3>
+
+                <p>10 / 10</p>
+
+            </div>
+
+            <div class="completion-box">
+
+                <h3>Time Used</h3>
+
+                <p>28 Minutes</p>
+
+            </div>
+
+        </div>
+
+        <div class="completion-buttons">
+
+            <button class="primary-btn">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                View Analytics
+
+            </button>
+
+            <button class="secondary-btn">
+
+                <i class="fa-solid fa-download"></i>
+
+                Download Report
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="js/interview.js"></script>
+<script src="js/script.js"></script>
+
+</main>
+
+</div>
+
+</body>
+
+</html>

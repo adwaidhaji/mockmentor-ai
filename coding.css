@@ -1,0 +1,196 @@
+/* ==========================================
+   Coding Header
+========================================== */
+
+.coding-header{
+    margin-bottom:30px;
+}
+
+.coding-header h2{
+    font-size:28px;
+    font-weight:700;
+    color:#1f2937;
+    margin-bottom:8px;
+}
+
+.coding-header p{
+    color:#6b7280;
+    margin-bottom:25px;
+}
+
+/* ==========================================
+   Challenge Info Cards
+========================================== */
+
+.coding-info{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.info-card{
+    background:#ffffff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.info-card:hover{
+    transform:translateY(-5px);
+}
+
+.info-card h3{
+    color:#6b7280;
+    font-size:15px;
+    margin-bottom:8px;
+}
+
+.info-card p{
+    font-size:20px;
+    font-weight:700;
+    color:#111827;
+}
+/* ==========================================
+   Problem Card
+========================================== */
+
+.problem-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:30px;
+    margin-top:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.problem-header{
+    margin-bottom:20px;
+}
+
+.problem-header h2{
+    font-size:28px;
+    color:#1f2937;
+}
+
+.problem-header i{
+    color:#2563eb;
+    margin-right:8px;
+}
+
+.problem-body h3{
+    font-size:26px;
+    color:#111827;
+    margin-bottom:15px;
+}
+
+.problem-body p{
+    color:#4b5563;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.problem-body h4{
+    margin-bottom:12px;
+    color:#1f2937;
+}
+
+.problem-body pre{
+    background:#111827;
+    color:#f9fafb;
+    padding:20px;
+    border-radius:15px;
+    overflow:auto;
+    font-size:15px;
+    line-height:1.7;
+    font-family:Consolas, monospace;
+}
+/* ==========================================
+   Code Editor
+========================================== */
+
+.editor-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:30px;
+    margin-top:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.editor-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.editor-header h2{
+    font-size:28px;
+    color:#1f2937;
+}
+
+.editor-header i{
+    color:#2563eb;
+    margin-right:10px;
+}
+
+.language-badge{
+    background:#2563eb;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.editor-card textarea{
+    width:100%;
+    min-height:320px;
+    padding:20px;
+    border:2px solid #e5e7eb;
+    border-radius:15px;
+    resize:vertical;
+    outline:none;
+    font-size:16px;
+    font-family:Consolas, monospace;
+    transition:.3s;
+}
+
+.editor-card textarea:focus{
+    border-color:#2563eb;
+}
+
+.editor-buttons{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin-top:20px;
+}
+
+.run-btn,
+.submit-btn{
+    padding:14px 28px;
+    border:none;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.run-btn{
+    background:#10b981;
+    color:#fff;
+}
+
+.run-btn:hover{
+    background:#059669;
+}
+
+.submit-btn{
+    background:#2563eb;
+    color:#fff;
+}
+
+.submit-btn:hover{
+    background:#1d4ed8;
+}

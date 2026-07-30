@@ -1,0 +1,107 @@
+/* ==========================================
+   Settings Card
+========================================== */
+
+.settings-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.setting-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.setting-item:last-of-type{
+    border-bottom:none;
+}
+
+.setting-item span{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:16px;
+    font-weight:500;
+    color:#1f2937;
+}
+
+.setting-item i{
+    color:#2563eb;
+    font-size:18px;
+}
+
+.setting-item input[type="checkbox"]{
+    width:22px;
+    height:22px;
+    cursor:pointer;
+}
+
+.setting-item select{
+    padding:10px 15px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+.action-btn,
+.delete-btn{
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.action-btn{
+    background:#2563eb;
+    color:#fff;
+}
+
+.action-btn:hover{
+    background:#1d4ed8;
+}
+
+.delete-btn{
+    background:#ef4444;
+    color:#fff;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}
+
+.save-btn{
+    margin-top:35px;
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    background:#2563eb;
+    color:#fff;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.save-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+@media(max-width:768px){
+
+    .setting-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+}

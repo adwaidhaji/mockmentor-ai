@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analyzer | MockMentor AI</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="resume.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-robot"></i>
+            <h2>MockMentor AI</h2>
+        </div>
+
+        <ul class="nav-links">
+
+           <li>
+    <a href="dashboard.html">
+        <i class="fa-solid fa-house"></i>
+        <span>Dashboard</span>
+    </a>
+</li>
+
+            <li>
+    <a href="interview.html">
+        <i class="fa-solid fa-microphone"></i>
+        <span>AI Interview</span>
+    </a>
+</li>
+
+           <li>
+    <a href="coding.html">
+        <i class="fa-solid fa-code"></i>
+        <span>Coding Round</span>
+    </a>
+</li>
+
+           <li class="active">
+    <a href="resume.html">
+        <i class="fa-solid fa-file-lines"></i>
+        <span>Resume Analyzer</span>
+    </a>
+</li>
+
+           <li>
+    <a href="analytics.html">
+        <i class="fa-solid fa-chart-line"></i>
+        <span>Analytics</span>
+    </a>
+</li>
+
+<li>
+    <a href="history.html">
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        <span>History</span>
+    </a>
+</li>
+
+<li>
+    <a href="profile.html">
+        <i class="fa-solid fa-user"></i>
+        <span>Profile</span>
+    </a>
+</li>
+
+<li>
+    <a href="settings.html">
+        <i class="fa-solid fa-gear"></i>
+        <span>Settings</span>
+    </a>
+</li>
+
+        </ul>
+
+        <div class="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Logout</span>
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <header class="header">
+
+            <div class="welcome">
+                <h1>Resume Analyzer</h1>
+                <p>Upload your resume and receive AI-powered feedback.</p>
+            </div>
+
+        </header>
+
+        <div class="content">
+
+            <section class="resume-upload">
+
+                <div class="upload-box">
+
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                    <h2>Upload Resume</h2>
+
+                    <p>Supported formats: PDF, DOC, DOCX</p>
+
+                    <input type="file">
+
+                    <button>Analyze Resume</button>
+
+                </div>
+
+            </section>
+            <section class="analysis-results">
+
+    <div class="score-card">
+
+        <h2>Resume Score</h2>
+
+        <div class="score-circle">
+            <span>92</span>
+        </div>
+
+        <p>Excellent! Your resume is ATS-friendly.</p>
+
+    </div>
+
+    <div class="feedback-card">
+
+        <h2>AI Feedback</h2>
+
+        <div class="feedback-item success">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Strong technical skills section.</span>
+        </div>
+
+        <div class="feedback-item success">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Projects are well described.</span>
+        </div>
+
+        <div class="feedback-item warning">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Add more measurable achievements.</span>
+        </div>
+
+        <div class="feedback-item warning">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Improve formatting consistency.</span>
+        </div>
+
+    </div>
+
+</section>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

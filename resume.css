@@ -1,0 +1,138 @@
+/* ==========================================
+   Resume Upload Section
+========================================== */
+
+.resume-upload{
+    display:flex;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.upload-box{
+    width:100%;
+    max-width:700px;
+    background:#ffffff;
+    border-radius:20px;
+    padding:50px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.upload-box i{
+    font-size:70px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.upload-box h2{
+    font-size:28px;
+    margin-bottom:10px;
+    color:#1f2937;
+}
+
+.upload-box p{
+    color:#6b7280;
+    margin-bottom:25px;
+}
+
+.upload-box input[type=file]{
+    width:100%;
+    padding:15px;
+    border:2px dashed #2563eb;
+    border-radius:12px;
+    background:#f8fafc;
+    cursor:pointer;
+}
+
+.upload-box button{
+    margin-top:25px;
+    padding:15px 35px;
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.upload-box button:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
+/* ==========================================
+   Analysis Results
+========================================== */
+
+.analysis-results{
+    display:grid;
+    grid-template-columns:320px 1fr;
+    gap:30px;
+    margin-top:40px;
+}
+
+.score-card,
+.feedback-card{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.score-card{
+    text-align:center;
+}
+
+.score-circle{
+    width:170px;
+    height:170px;
+    margin:25px auto;
+    border-radius:50%;
+    border:12px solid #2563eb;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.score-circle span{
+    font-size:48px;
+    font-weight:700;
+    color:#2563eb;
+}
+
+.feedback-card h2{
+    margin-bottom:25px;
+}
+
+.feedback-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:18px;
+    border-radius:12px;
+    margin-bottom:15px;
+    font-weight:500;
+}
+
+.feedback-item.success{
+    background:#ecfdf5;
+    color:#15803d;
+}
+
+.feedback-item.warning{
+    background:#fff7ed;
+    color:#c2410c;
+}
+
+.feedback-item i{
+    font-size:20px;
+}
+
+@media(max-width:900px){
+
+    .analysis-results{
+        grid-template-columns:1fr;
+    }
+
+}
